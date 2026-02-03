@@ -1,0 +1,301 @@
+*{
+    padding: 0;
+    margin: 0;
+    border-collapse: collapse;
+}
+
+
+body {
+    background: white;
+    font-family: sans-serif;
+    /* width: 85%; */
+    margin-inline: auto;
+}
+
+
+
+.barra-navegacion {
+    height: 7px;
+}
+
+.blogfoto{
+    width: 100%;}
+
+
+.menu {
+    background: #e9008f;
+    padding: 12px;
+    margin-top: -5px;
+
+}
+
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+}
+
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+.contenedor {
+    display:flex;
+    gap: 50px;
+}
+
+.columna-articulos {
+    width: 70%
+}
+
+.articulo {
+    margin-bottom: 40px;
+    border: 1px solid #b2b2b2 ;
+    border-radius: 13px;
+    padding: 30px;
+    margin-top:20px;
+
+}
+
+
+.titulo-articulo {
+    color:#eccdcd;
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-shadow:3px 3px 5px black;
+}
+
+
+.articulo-contenido {
+    display: flex;
+    gap: 20px;
+}
+
+
+.articulo-contenido img {
+    width: 290px;
+    border-radius: 2px;
+
+}
+
+.foto-londres-puente{
+    float: right;
+}
+
+
+.articulo-contenido p {
+    font-size: 14px;
+    text-align: justify;
+    font-weight: 300;
+
+}
+
+.boton-leer {
+    display: inline-block;
+    background: #024aff;
+    color: white;
+    padding: 10px 25px;
+    margin-top: 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 70%;
+}
+
+
+.boton-leer-2{
+    display: inline-block;
+    background: #024aff;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: left;
+}
+
+
+.fila-lateral {
+    width: 25%;
+}
+
+
+.lista-posts {
+    list-style: none;
+
+}
+
+
+.lista-posts li {
+    margin-bottom: 10px;
+}
+
+.lista-posts a {
+    color: #0077ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.foto-del-autor{
+    border-radius: 90%;
+    width: 190px;
+    height: 190px;
+    margin-left: 50px;
+}
+.sobre-el-autor{
+   margin-left: 35px;
+   color: #ffffff;
+   margin-left:90px;
+   text-shadow:3px 3px 5px black;
+}
+
+
+
+.alfa-slab-one-regular{
+  font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.autor{
+    background-color:#f779d3 ;
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 14px;
+}
+
+.opinion-del-autor{
+    line-height: 36px;
+    font-weight: 400;
+}
+
+.otros-post{
+    background-color:#edaedb;
+    margin-top: 30px;
+    border-radius: 14px;
+    padding: 20px;
+}
+
+.titulo-fila-lateral{
+ color: white;
+ text-shadow:3px 3px 5px black;
+ padding-bottom: 30px;
+}
+
+footer{
+    background-color: #e9008f;
+    display: grid;
+    grid-template-areas:
+    "foot-left foot-right"
+    "foot-down foot-down";
+
+}
+
+h1{
+    color: white;
+     text-shadow:3px 3px 5px black;
+     margin-top: 3px;
+}
+
+.foot-right{
+    text-align: end;
+    grid-area: foot-right;
+    margin-right: 30px;
+  
+}
+
+.foot-left{
+    grid-area:foot-left ;
+}
+
+.foot-down{
+    grid-area: foot-down;
+    text-align: center;
+    margin-top: 10px;
+    background-color: purple;
+    padding: 9px;
+}
+
+
+ .text-footer{
+  width:750px;
+  font-weight: 300;
+  text-align: left;
+ }
+
+ .web{
+    text-decoration: none;
+    color:#000000;
+ }
+
+/* Nosotros */
+
+.grid-container{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+}
+
+.nuestro-equipo{
+   color: #000000;
+   text-shadow: none;
+   text-align: center;
+   margin-top: 70px;
+   font-size: 60px;
+}
+ .contenedor-nosotros{
+    background-color:#2596be;
+    margin: 25px;
+    row-gap: 40px;
+    padding-bottom: 20px;
+    border: solid 1px black;
+    margin-top: 90px;
+}
+
+.cabecera{
+   background-image:url("../IMG/blue-wallpaper-7240665_1920.jpg");
+   height: 80px;
+}
+.fotos-nosotros{
+    border-radius: 50%;
+    width:140px ;
+    height:140px ;
+    margin-left: 96px;
+    margin-top: -60px;
+}
+
+.nombre span{
+    color: rgb(63, 63, 63);
+}
+
+.nombre,.profesion, p{
+    text-align: center;
+    line-height: 2.5;
+    font-weight: bolder;
+}
+
+.profesion{
+    color: rgb(126, 55, 126);
+    font-weight: bold;
+    text-shadow: 1px 1px 1px black;
+}
+.email{
+    text-align: center;
+    font-weight: bolder;
+}
+
+
+ /* Contacto */
+
+.contacta-con-nosotros{
+    background-color: purple;
+    
+
+}
